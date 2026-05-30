@@ -1,7 +1,6 @@
 # R-B-Prediction-Model
 Python code that takes a song and determines if it will likely chart based on musical features.
-## Why? 
-I discovered an R&B artist who opened at my first solo concert. After listening to his music on repeat, I wondered why I had not heard of him sooner. 
+**Why?** I discovered an R&B artist who opened at my first solo concert. After listening to his music on repeat, I wondered why I had not heard of him sooner. 
 He has an old soul and his use of instrumentals intrigued me. His raspy voice intrigued me. It got me to thinking if there was a way to determine if his music is
 chart worthy. In my opinion, he most definitley is, but I wanted to see if I could prove it statistically. I wondered if there was correlation between music features
 and success on charts, so I tested it.
